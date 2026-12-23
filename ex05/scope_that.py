@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 
 def add_one(value):
-    value = value + 1
-
+    value +=1
 
 number = 10
 
